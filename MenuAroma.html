@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منوی کافه AROMA</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #f8f0e3;
+      margin: 0;
+      padding: 0;
+      color: #3b2d2d;
+    }
+    header {
+      background: #5a3e36;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+    header a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 0 10px;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+     h2 {
+      border-bottom: 2px solid #5a3e36;
+      padding-bottom: 5px;
+      margin-top: 30px;
+      color: #5a3e36;
+      display: flex;
+      align-items: center;
+    }
+    h2 img {
+      height: 40px;
+      width: 40px;
+      margin-left: 10px;
+      border-radius: 5px;
+      object-fit: cover;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 0;
+      border-bottom: 1px dashed #c2a68c;
+    }
+    li img {
+      height: 40px;
+      width: 40px;
+      border-radius: 5px;
+      object-fit: cover;
+      margin-left: 10px;
+    }
+    li span {
+      font-weight: bold;
+    }
+    .search-box {
+      margin: 20px 0;
+      text-align: center;
+    }
+    .search-box input {
+      width: 80%;
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #c2a68c;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#menu">مشاهده منو</a>
+  </header>
+
+  <div class="container" id="menu">
+    <h1>منوی کافه AROMA</h1>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="جستجو در منو..." onkeyup="searchMenu()">
+    </div>
+
+    <h2>
+      <img src="https://picmap.ir/storage/photos/2023/4/Fd8aY74P7I4OfKk_640.jpg" alt="قهوه">
+      قهوه
+    </h2>
+    <ul>
+      <li><span> </span> روبوستا / عربیکا / بلند</li>
+      <li><span>اسپرسو</span> 60 / 70 / 65</li>
+      <li><span>آمریکانو</span> 65 / 75 / 70</li>
+      <li><span>لاته</span> 75 / 85 / 80</li>
+      <li><span>کاپوچینو</span> 75 / 85 / 80</li>
+      <li><span>فلت وایت</span> 70 / 80 / 75</li>
+      <li><span>کورتادو</span> 65 / 75 / 70</li>
+      <li><span>ماکیاتو</span> 85 / 95 / 90</li>
+      <li><span>ماکیاتو لوتوس</span> 95 / 110 / 105</li>
+      <li><span>موکا</span> 85 /95 /90</li>
+      <li><span>نسکافه</span> 80</li>
+    </ul>
+
+    <h2>
+      <img src="https://esfahancoffee.com/uploads/c06ad6fde5bd4f2eaaea703d5f6cbce5.w_250,h_250,r_k.jpg" alt="قهوه دمی">
+      قهوه دمی
+    </h2>
+    <ul>
+      <li><span>ترک</span> 65</li>
+      <li><span>فرانسه</span> 65</li>
+      <li><span>کمکس</span> 80</li>
+      <li><span>سایفون</span> 80</li>
+      <li><span>ایروپرس</span> 80</li>
+    </ul>
+
+     <h2>
+      <img src="https://api.ptrcompany.com/storage/editor/images/2022-04-10/n8Qb1rvAv/original.png" alt="آیس کافی">
+      آیس کافی
+    </h2>
+    <ul>
+      <li><span> </span> روبوستا / عربیکا / بلند</li>
+      <li><span>آیس آمریکانو</span> 63 / 77 / 73</li>
+      <li><span>آیس لاته</span> 78 / 87 / 83</li>
+      <li><span>آیس ماکیاتو</span> 87 / 97 / 93</li>
+      <li><span>آیس موکا</span> 87 / 97 / 93</li>
+      <li><span>بلو سودا</span> 80 / 95 / 90</li>
+      <li><span>رد سودا</span> 80 / 95 / 90</li>
+      <li><span>آفوگاتو</span> 80 /93 /88</li>
+      <li><span>آفوگاتو ایتالیایی</span> 90 / 100 /95</li>
+      <li><span>اورنج اسپرسو</span> 85 / 105 / 95</li>
+      <li><span>آیس لاته استرابری</span> 120 / 130 / 125</li>
+    </ul>
+
+    <h2>
+      <img src="https://media.hamshahrionline.ir/d/2022/01/09/4/4630349.jpg" alt="هات دی کف">
+      هات دی کف
+    </h2>
+    <ul>
+      <li><span>هات چاکلت</span> 75</li>
+      <li><span>وایت چاکلت</span> 75</li>
+      <li><span>پینک چاکلت</span> 75</li>
+      <li><span>ماسالا</span> 75</li>
+      <li><span>کرک</span> 75</li>
+    </ul>
+
+   <h2>
+      <img src="https://bayanbox.ir/preview/44006080777655555/aa3220aa-8c8f-404b-ac2d-a3f7c99ebcaa.jpg" alt="میلک شیک">
+      میلک شیک
+    </h2>
+    <ul>
+      <li><span>وانیل</span> 110</li>
+      <li><span>شکلات</span> 110</li>
+      <li><span>قهوه</span> 115</li>
+      <li><span>بادام زمینی</span> 135</li>
+      <li><span>بیسکویت</span> 130</li>
+      <li><span>موز شکلات</span> 140</li>
+      <li><span>موز گردو</span> 145</li>
+      <li><span>توت فرنگی</span> 125</li>
+      <li><span>نوتلا</span> 150</li>
+      <li><span>لوتوس</span> 150</li>
+      <li><span>موز انبه</span> 250</li>
+      <li><span>نارگیل</span> 125</li>
+      <li><span>کوکو استرابری</span> 150</li>
+    </ul>
+
+    <h2>
+      <img src="https://fs.noorgram.ir/pic/2020/38/%D8%B9%DA%A9%D8%B3%20%D9%84%DB%8C%D9%88%D8%A7%D9%86%20%DA%86%D8%A7%DB%8C.jpg" alt="گرم نوش">
+      گرم نوش
+    </h2>
+    <ul>
+      <li><span>چای</span> 60</li>
+      <li><span>چای سبز</span> 70</li>
+      <li><span>چای ترش</span> 70</li>
+      <li><span>چای زعفران</span> 80</li>
+      <li><span>چای سیب گلابی</span> 70</li>
+      <li><span>گل گاو زبان</span> 80</li>
+    </ul>
+
+    <h2>
+      <img src="https://esfahancoffee.com/uploads/d1421e2954d3450cacff0f3a1cc8f190.jpg" alt="ماکتیل">
+      ماکتیل
+    </h2>
+    <ul>
+      <li><span>لیموناد</span> 85</li>
+      <li><span>موهیتو</span> 85</li>
+      <li><span>ردموهیتو</span> 90</li>
+      <li><span>بلواسکای</span> 95</li>
+      <li><span>پیناکولادا</span> 110</li>
+      <li><span>پینکی درینک</span> 95</li>
+    </ul>
+
+    <h2>
+      <img src="https://teashopworld.com/wp-content/uploads/2024/06/image4-1.jpg" alt="ماچا">
+      ماچا
+    </h2>
+    <ul>
+      <li><span>ماچا لاته</span> 120</li>
+      <li><span>آیس ماچا لاته (انبه-فندق-وانیل-کارامل-نارگیل)</span> 135</li>
+    </ul>
+
+    <h2>
+      <img src="https://parsiday.com/wp-content/uploads/2020/11/chiz-cake-3.jpg" alt="کیک">
+      کیک
+    </h2>
+    <ul>
+      <li><span>کیک روز</span></li>
+      <li><span>کوکی</span></li>
+      <li><span>کروسان</span></li>
+    </ul>
+
+    <h2></h2>
+    <ul>
+      <li><span>شیرعسل</span> 70</li>
+      <li><span>شیرموز</span> 70</li>
+      <li><span> شیرعسل دارچین</span> 80</li>
+  </div>
+
+  <script>
+    function searchMenu() {
+      const input = document.getElementById("searchInput").value.toLowerCase();
+      const items = document.querySelectorAll("ul li");
+      items.forEach(item => {
+        const text = item.innerText.toLowerCase();
+        item.style.display = text.includes(input) ? "flex" : "none";
+      });
+    }
+  </script>
+</body>
+</html>
